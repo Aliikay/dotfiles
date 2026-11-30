@@ -373,7 +373,7 @@ in {
 
   # Security
   security.sudo.extraConfig = ''
-    Defaults passwd_timeout=0
+    Defaults pwfeedback,passwd_timeout=0
   '';
   security.apparmor.enable = true;
 
