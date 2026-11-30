@@ -82,7 +82,9 @@ in (emacsWithPackagesFromUsePackage {
       typescript-language-server # JS and Typescript
       cargo # Rust
       rust-analyzer # Rust
-      rustfmt
+      rustfmt # Rust
+      python314Packages.python-lsp-server # Python
+      python314Packages.jedi-language-server # Python
       tailwindcss-language-server # CSS
       vscode-langservers-extracted # HTML, CSS, JSON, esLint
       omnisharp-roslyn # CSharp

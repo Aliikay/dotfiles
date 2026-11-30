@@ -270,10 +270,10 @@
 	      ("<right>" . dired-find-file)))
   
 ; Beacon
-(use-package beacon
-  :init (beacon-mode 1)
-  :config
-  (setq beacon-color "#ea9a97"))
+;; (use-package beacon
+;;   :init (beacon-mode 1)
+;;   :config
+;;   (setq beacon-color "#ea9a97"))
 
 ; Ivy completion
 (use-package ivy
