@@ -308,7 +308,7 @@
     tuba
     # upscaler
     valent
-    vesktop
+    # vesktop
     vlc
     pkgs-unstable.vscode.fhs
     #video-trimmer
