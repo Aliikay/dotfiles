@@ -38,7 +38,7 @@
     atuin
     aria2
     pkgs-unstable.archipelago
-    ani-cli
+    pkgs-unstable.ani-cli
     android-tools
     android-studio
     aspell

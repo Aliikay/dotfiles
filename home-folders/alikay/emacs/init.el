@@ -20,7 +20,7 @@
 (tool-bar-mode -1) ; Hide the toolbar
 (menu-bar-mode -1) ; Show the menubar (File, Edit, etc...)
 (scroll-bar-mode -1)
-; (tab-bar-mode 1) ; Show tabs bar at the top
+;(tab-bar-mode 1) ; Show tabs bar at the top
 ;(setq tab-bar-show 1) ; Only show tabs when > 1 tab is open
 (setq inhibit-startup-message t) ; Hide the splash screen
 (setq visible-bell t) ; Flash the top and bottom of the screen when the bell would ring
