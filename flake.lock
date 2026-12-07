@@ -267,6 +267,22 @@
         "type": "github"
       }
     },
+    "nixpkgs-last-stable": {
+      "locked": {
+        "lastModified": 1796497007,
+        "narHash": "sha256-OLXAYm7X3o5DT6GcQrD/RzZ5EzR1gPrAja/KVTvVoYI=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "3c1b4aef12b6d7161428c0a4caf721a9ebc69277",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-26.05",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs-stable": {
       "locked": {
         "lastModified": 1796369363,
@@ -391,6 +407,7 @@
         "nix-flatpak": "nix-flatpak",
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs_4",
+        "nixpkgs-last-stable": "nixpkgs-last-stable",
         "nixpkgs-unstable": "nixpkgs-unstable",
         "stylix": "stylix"
       }

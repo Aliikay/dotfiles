@@ -30,7 +30,6 @@ window#waybar {
 window#waybar box {
     padding-left: 1px;
     padding-right: 1px;
-    min-width: 32px;
 }
 
 .modules-left,
@@ -104,7 +103,7 @@ window#waybar box {
     margin-left: 3px;
     margin-right: 3px;
 
-    padding-left: 2px;
+    /* padding-left: 2px; */
 
     border-radius: 4px;
 
@@ -130,8 +129,6 @@ window#waybar box {
 #cpu:hover,
 #battery:hover,
 #temperature:hover,
-/*#tray:hover,*/
-/*#workspaces:hover,*/
 #memory:hover,
 #power-profiles-daemon:hover,
 #custom-applauncher:hover,
@@ -147,6 +144,29 @@ window#waybar box {
     box-shadow: inset 0px 3px 3px -3px rgba(255, 255, 255, 0.5);
     animation-name: hoverIn;
     animation-duration: 0.3s;
+}
+
+/* Fix module content padding */
+#custom-systemmenu {
+    padding-left: 16px;
+    padding-right:0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+}
+
+#workspaces label {
+    min-width: 30px;
+}
+
+#custom-notification,
+#custom-clipboard,
+#custom-quit,
+#custom-lock,
+#custom-reboot,
+#custom-sleep,
+#custom-power
+{
+    padding-left: 12px;
 }
 
 /* Specific Modules */

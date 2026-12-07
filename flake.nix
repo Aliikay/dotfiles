@@ -17,7 +17,7 @@
     #nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-25.05";
 
     # Last stable branch of nixpkgs, used for version rollback
-    #nixpkgs-last-stable.url = "github:nixos/nixpkgs/nixos-24.11";
+    nixpkgs-last-stable.url = "github:nixos/nixpkgs/nixos-26.05";
 
     # Makes various tweaks for audio production
     #musnix = {
@@ -103,7 +103,7 @@
     nixpkgs-unstable,
     #nixpkgs-pinned,
     #nixpkgs-stable,
-    #nixpkgs-last-stable,
+    nixpkgs-last-stable,
     home-manager,
     ...
   }: let
@@ -119,13 +119,13 @@
         config.allowUnfree = true;
       };
 
-      #pkgs-last-stable = import nixpkgs-last-stable {
-      # Refer to the `system` parameter from
-      # the outer scope recursively
-      #  inherit inputs;
-      #  system = "x86_64-linux";
-      #  config.allowUnfree = true;
-      #};
+      pkgs-last-stable = import nixpkgs-last-stable {
+        # Refer to the `system` parameter from
+        # the outer scope recursively
+        inherit inputs;
+        system = "x86_64-linux";
+        config.allowUnfree = true;
+      };
 
       pkgs-unstable = import nixpkgs-unstable {
         # Refer to the `system` parameter from
