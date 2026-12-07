@@ -26,9 +26,9 @@
       # dark = "Gruvbox-Plus-Dark";
       # light = "Gruvbox-Plus-Light";
 
-      # package = pkgs.xfce4-icon-theme;
-      # dark = "elementary-xfce";
-      # light = "elementary-xfce";
+      package = pkgs.xfce4-icon-theme;
+      dark = "elementary-xfce";
+      light = "elementary-xfce";
 
       # package = pkgs.iconpack-obsidian;
       # dark = "Obsidian-Gray";
@@ -42,9 +42,9 @@
       # dark = "Delft-Aqua";
       # light = "Delft-Aqua";
 
-      package = pkgs.kdePackages.oxygen-icons;
-      dark = "oxygen";
-      light = "oxygen";
+      #package = pkgs.kdePackages.oxygen-icons;
+      #dark = "oxygen";
+      #light = "oxygen";
     };
   };
 

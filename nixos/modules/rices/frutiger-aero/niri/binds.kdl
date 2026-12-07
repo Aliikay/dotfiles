@@ -291,6 +291,7 @@ binds {
 
     // Mod+Space hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel" "--terminal=alacritty -e"; }
     Mod+Space hotkey-overlay-title="Run an Application" { spawn "~/dotfiles/scripts/toggle-launcher.sh"; }
+    Mod+Shift+Space { spawn "~/dotfiles/scripts/toggle-split-tunneled-launcher.sh"; }
     
     // Mod pass-through=false { // Disabled until next release
     // 	press { spawn "~/dotfiles/scripts/toggle-launcher.sh"; }

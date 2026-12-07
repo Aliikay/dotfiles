@@ -251,9 +251,9 @@
     poptracker #randomizer tracker for archipelago
     #psensor #deprecated due to lack of maintenence
 
-    pkgs.rocmPackages.clr
-    pkgs.rocmPackages.rocblas
-    pkgs.rocmPackages.hipblas
+    rocmPackages.clr
+    rocmPackages.rocblas
+    rocmPackages.hipblas
 
     qtscrcpy
 
@@ -310,7 +310,7 @@
     valent
     # vesktop
     vlc
-    pkgs-unstable.vscode.fhs
+    vscode.fhs
     #video-trimmer
     wineWow64Packages.stable
     #warp
@@ -326,7 +326,7 @@
     youtube-tui
     yazi
     #uwuify
-    pkgs-unstable.zed-editor
+    zed-editor
     #zellij
 
     #inputs.nixos-conf-editor.packages.${system}.nixos-conf-editor

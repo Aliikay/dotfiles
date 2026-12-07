@@ -61,7 +61,7 @@ in {
 
   # Disable boot messages to not interrupt the boot splash
   boot.consoleLogLevel = 0;
-  boot.initrd.verbose = false;
+  #boot.initrd.verbose = false;
 
   # Enable plymouth for a good looking boot splash
   boot.plymouth = {
@@ -323,7 +323,7 @@ in {
   # Mullvad
   services.mullvad-vpn = {
     enable = true;
-    package = pkgs.mullvad-vpn;
+    #package = pkgs.mullvad-vpn;
   };
 
   # Configure keymap in X11
