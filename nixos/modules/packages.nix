@@ -322,6 +322,7 @@
     #x2goclient
     thunar
     varia
+    # ventoy-full-qt
     yt-dlp
     youtube-tui
     yazi
