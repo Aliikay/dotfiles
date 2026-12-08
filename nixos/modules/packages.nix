@@ -209,6 +209,7 @@
     #mousam
     #moonlight-qt
     mpv
+    mullvad-vpn
     #mousai
     mission-center
     nautilus-open-any-terminal
