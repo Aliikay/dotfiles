@@ -186,7 +186,7 @@
   },
   "custom/clipboard": {
     "format": "",
-    "on-click": "cliphist list | fuzzel --dmenu --lines 32 --anchor top | cliphist decode | wl-copy",
+    "on-click": "~/dotfiles/scripts/toggle-clipboard.sh",
     "on-click-right": "zenity --question --title=\"Clear history?\" --text=\"Clear all of the clipboard history?\" && cliphist wipe"
     // "rotate": 270
   },

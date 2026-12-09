@@ -225,6 +225,7 @@ window-rule {
 layer-rule {
     match namespace="swaync-notification-window"
     match namespace="swaync-control-center"
+    match namespace="clipboard-history"
 
     block-out-from "screencast"
     opacity 1.0
