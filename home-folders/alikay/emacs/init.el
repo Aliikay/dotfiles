@@ -203,6 +203,10 @@
 (setq read-process-output-max (* 4 1024 1024)) ; Allow LSP to read a sensible amount of data
 (setq gc-cons-threshold 100000000)
 
+(use-package flyspell
+  :config
+  (add-to-list 'auto-mode-alist '("\\.md\\'" . flyspell-mode)))
+
 (use-package flycheck
   :config
   (global-flycheck-annotate-mode t) ; Inline error diagnostics
