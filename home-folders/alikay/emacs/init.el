@@ -68,6 +68,7 @@
 ; Line Numbers
 ; (column-number-mode)
 (global-display-line-numbers-mode 1)
+(setq display-line-numbers-type 'relative)
 (dolist (mode '(org-mode-hook ; Don't display line numbers in the following modes
 		term-mode-hook
 		shell-mode-hook
@@ -331,9 +332,9 @@
                                   dashboard-insert-items
                                   dashboard-insert-newline))
                                   ;dashboard-insert-footer))
-  (setq dashboard-items '((recents   . 5)
+  (setq dashboard-items '((recents   . 10)
                           ;(bookmarks . 5)
-                          (projects  . 5)
+                          (projects  . 10)
                           (agenda    . 5)))
                           ;(registers . 5)))
   (setq dashboard-startup-banner 'logo)
