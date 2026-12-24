@@ -78,6 +78,8 @@
     #ckan # KSP Mod Manager
     #cartero
     commit
+    cosmic-files
+    cosmic-settings
     #cubiomes-viewer
     #davinci-resolve
     #dart-sass
