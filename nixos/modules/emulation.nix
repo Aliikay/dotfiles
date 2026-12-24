@@ -39,6 +39,9 @@
     # Switch
     ryubing
     #torzu # got DMCA'd >n<
+
+    # Flash
+    ruffle
   ];
 
   # Flatpaks
